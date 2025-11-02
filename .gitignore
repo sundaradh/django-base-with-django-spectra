@@ -1,0 +1,12 @@
+*.pyc
+__pycache__/
+db.sqlite3
+*.log
+.env
+venv/
+env/
+.venv/
+.vscode/
+.idea/
+*.swp
+*.swo
